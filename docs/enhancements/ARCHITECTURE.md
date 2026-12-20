@@ -1,0 +1,3 @@
+# Architecture notes
+
+Preserve upstream Discovery, Sensor, Detection and Common boundaries. Proposed extensions: source enumeration -> evidence extraction -> identity resolution -> inventory; session adapters -> normalized events -> detection. Runtime telemetry is a separate future research track. Do not treat a filename, port or model API connection alone as proof of agent identity. Keep unknown candidates and coverage gaps explicit. Prefer existing schemas and extension points before adding new abstractions. No mandatory network service or new dependency in phase 1. This is a design direction, not an implementation claim.
